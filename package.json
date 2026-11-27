@@ -1,14 +1,28 @@
 {
   "name": "low-tide-theme",
   "displayName": "Low Tide",
-  "description": "A dark, calm theme with a deep blue-grey background, soft muted colours and a seamless, borderless UI.",
-  "version": "0.1.0",
+  "description": "A dark, minimal theme: neutral graphite surfaces, hairline borders, and soft lime, pink and periwinkle code colours.",
+  "version": "0.2.0",
   "publisher": "saikomantisu",
   "license": "MIT",
-  "engines": { "vscode": "^1.80.0" },
-  "categories": ["Themes"],
-  "keywords": ["theme", "dark", "calm", "minimal", "blue", "muted", "low contrast"],
-  "galleryBanner": { "color": "#1b2030", "theme": "dark" },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "graphite",
+    "minimal",
+    "neutral",
+    "charcoal"
+  ],
+  "galleryBanner": {
+    "color": "#131619",
+    "theme": "dark"
+  },
   "contributes": {
     "themes": [
       {

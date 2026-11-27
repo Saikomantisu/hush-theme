@@ -1,29 +1,30 @@
 # Low Tide
 
-A dark, calm theme for VS Code. Deep blue-grey background, soft muted colours, and a seamless UI where the sidebar, tabs, panel and status bar all blend into the editor with no borders.
+A dark, minimal theme for VS Code. Neutral graphite surfaces, the sidebar and bars one step lighter than the editor, hairline borders, and soft lime, pink and periwinkle code colours.
 
 ## Palette
 
 | Role | Colour |
 |---|---|
-| Background | `#1b2030` |
-| Text | `#c8cfdc` |
-| Comments | `#6a7590` |
-| Keywords | `#b49ce0` lavender |
-| Functions / accent | `#7fa7e8` blue |
-| Strings | `#a3c9a0` sage |
-| Numbers & constants | `#e0a87a` apricot |
-| Types & classes | `#e6c88a` gold |
-| Properties | `#9fc4d9` pale cyan |
-| Tags, `this` / `self` | `#e08f8f` rose |
-| Regex & escapes | `#7fcfc0` teal |
+| Editor background | `#131619` |
+| Sidebar & bars | `#17191c` |
+| Borders | `#25282c` |
+| Text | `#e6e7e9` |
+| Comments | `#74787f` |
+| Keywords, tags, `this` / `self` | `#f0718a` pink |
+| Strings | `#d4dc8a` lime |
+| Functions | `#9aa7f7` periwinkle |
+| Numbers & constants | `#e5a85a` orange |
+| Types & classes, regex | `#5fc4b4` teal |
+| Properties | `#b9c0f7` pale blue |
+| Buttons & badges | `#3b82f6` blue |
 
 ## Install
 
 From a `.vsix` file:
 
 ```bash
-code --install-extension low-tide-theme-0.1.0.vsix
+code --install-extension low-tide-theme-0.2.0.vsix
 ```
 
 Then pick **Low Tide** from **Preferences → Theme → Color Theme**.
