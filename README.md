@@ -10,7 +10,7 @@ A dark, minimal theme for VS Code. Neutral graphite surfaces, the sidebar and ba
 
 Previews show the theme's exact syntax colours, rendered with VS Code's own grammars. Font: JetBrains Mono.
 
-Hush is designed to sit in a quiet editor. The matching settings (minimal UI, fonts, calm icons) live in a separate setup repo.
+Hush is designed to sit in a quiet editor. The matching settings (minimal UI, fonts, calm icons) live in [vscode-setup](https://github.com/Saikomantisu/vscode-setup).
 
 ## Palette
 
