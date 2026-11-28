@@ -339,7 +339,7 @@
     },
     {
       "name": "Functions",
-      "scope": ["entity.name.function", "meta.function-call entity.name.function", "support.function", "variable.function", "meta.method-call", "entity.name.method"],
+      "scope": ["entity.name.function", "meta.function-call entity.name.function", "support.function", "variable.function", "meta.method-call", "entity.name.method", "meta.function-call.generic.python"],
       "settings": { "foreground": "#adb4e4" }
     },
     {
@@ -420,12 +420,12 @@
     {
       "name": "Markdown bold",
       "scope": ["markup.bold"],
-      "settings": { "foreground": "#73b0a6", "fontStyle": "bold" }
+      "settings": { "foreground": "#e6e7e9", "fontStyle": "bold" }
     },
     {
       "name": "Markdown italic",
       "scope": ["markup.italic"],
-      "settings": { "foreground": "#d78a99", "fontStyle": "italic" }
+      "settings": { "foreground": "#e6e7e9", "fontStyle": "italic" }
     },
     {
       "name": "Markdown links",
@@ -451,6 +451,36 @@
       "name": "Diff changed",
       "scope": ["markup.changed"],
       "settings": { "foreground": "#adb4e4" }
+    },
+    {
+      "name": "Python f-string placeholders",
+      "scope": ["constant.character.format.placeholder.other.python"],
+      "settings": { "foreground": "#73b0a6" }
+    },
+    {
+      "name": "Django template braces",
+      "scope": ["entity.tag.tagbraces.django"],
+      "settings": { "foreground": "#73b0a6" }
+    },
+    {
+      "name": "Django template variables",
+      "scope": ["string.unquoted.tag-string.django"],
+      "settings": { "foreground": "#e6e7e9" }
+    },
+    {
+      "name": "Django filters",
+      "scope": ["keyword.control.filter.django"],
+      "settings": { "foreground": "#adb4e4" }
+    },
+    {
+      "name": "Django filter pipe",
+      "scope": ["entity.tag.filter-pipe.django"],
+      "settings": { "foreground": "#a9adb3" }
+    },
+    {
+      "name": "PHP type hints and namespaces",
+      "scope": ["keyword.other.type.php", "support.other.namespace.php"],
+      "settings": { "foreground": "#73b0a6" }
     },
     {
       "name": "Invalid",
