@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.0
+- Renamed from the working title "Low Tide" to **Hush**.
+
 ## 0.3.2
 - Reverted the 0.3.1 surface changes; back to the 0.3.0 look.
 

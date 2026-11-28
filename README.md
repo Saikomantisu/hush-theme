@@ -1,4 +1,4 @@
-# Low Tide
+# Hush
 
 A dark, minimal theme for VS Code. Neutral graphite surfaces, the sidebar and bars one step lighter than the editor, hairline borders, and soft, low-saturation code colours.
 
@@ -24,10 +24,10 @@ A dark, minimal theme for VS Code. Neutral graphite surfaces, the sidebar and ba
 From a `.vsix` file:
 
 ```bash
-code --install-extension low-tide-theme-0.3.2.vsix
+code --install-extension hush-theme-0.3.2.vsix
 ```
 
-Then pick **Low Tide** from **Preferences → Theme → Color Theme**.
+Then pick **Hush** from **Preferences → Theme → Color Theme**.
 
 ## License
 
