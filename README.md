@@ -7,8 +7,8 @@ A dark, minimal theme for VS Code. Neutral graphite surfaces, the sidebar and ba
 | Role | Colour |
 |---|---|
 | Editor background | `#131619` |
-| Sidebar & bars | `#1b1d21` |
-| Borders | `#2c2f35` |
+| Sidebar & bars | `#17191c` |
+| Borders | `#25282c` |
 | Text | `#e6e7e9` |
 | Comments | `#74787f` |
 | Keywords, tags, `this` / `self` | `#d78a99` pink |
@@ -24,7 +24,7 @@ A dark, minimal theme for VS Code. Neutral graphite surfaces, the sidebar and ba
 From a `.vsix` file:
 
 ```bash
-code --install-extension low-tide-theme-0.3.1.vsix
+code --install-extension low-tide-theme-0.3.2.vsix
 ```
 
 Then pick **Low Tide** from **Preferences → Theme → Color Theme**.

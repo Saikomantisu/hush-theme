@@ -1,7 +1,7 @@
 # Changelog
 
-## 0.3.1
-- Solid, more distinct surfaces: sidebar and bars a clearer step up from the editor, popups solid with deeper shadows, list hover solid instead of see-through, slightly more visible borders.
+## 0.3.2
+- Reverted the 0.3.1 surface changes; back to the 0.3.0 look.
 
 ## 0.3.0
 - Calmer code colours: every syntax and terminal colour about 40% less saturated, same brightness.
