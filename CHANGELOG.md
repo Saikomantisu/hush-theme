@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.0
+- Calmer code colours: every syntax and terminal colour about 40% less saturated, same brightness.
+
 ## 0.2.0
 - New look: neutral graphite base instead of blue-grey, with hairline borders and lime, pink, periwinkle, orange and teal code colours.
 
