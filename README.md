@@ -8,7 +8,7 @@ A dark, minimal theme for VS Code. Neutral graphite surfaces, the sidebar and ba
 |---|---|
 | ![Hush with Python](images/python.png) | ![Hush with Django templates](images/django.png) |
 
-Previews show the theme's exact syntax colours, rendered with VS Code's own grammars. Font: JetBrains Mono.
+Real screenshots of VS Code with Hush, JetBrains Mono, [Symbols](https://marketplace.visualstudio.com/items?itemName=miguelsolorio.symbols) file icons and [Fluent Icons](https://marketplace.visualstudio.com/items?itemName=miguelsolorio.fluent-icons).
 
 Hush is designed to sit in a quiet editor. The matching settings (minimal UI, fonts, calm icons) live in [vscode-setup](https://github.com/Saikomantisu/vscode-setup).
 
