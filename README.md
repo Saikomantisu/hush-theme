@@ -31,11 +31,14 @@ Hush is designed to sit in a quiet editor. The matching settings (minimal UI, fo
 
 ## Install
 
-From a `.vsix` file:
+1. Download `hush-theme-0.4.0.vsix` from the [latest release](https://github.com/Saikomantisu/hush-theme/releases/latest).
+2. Install it:
 
 ```bash
-code --install-extension hush-theme-0.3.2.vsix
+code --install-extension hush-theme-0.4.0.vsix
 ```
+
+Or in VS Code: **Extensions → … → Install from VSIX…**
 
 Then pick **Hush** from **Preferences → Theme → Color Theme**.
 

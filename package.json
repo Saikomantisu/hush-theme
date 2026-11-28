@@ -33,5 +33,13 @@
         "path": "./themes/hush-color-theme.json"
       }
     ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Saikomantisu/hush-theme"
+  },
+  "homepage": "https://github.com/Saikomantisu/hush-theme#readme",
+  "bugs": {
+    "url": "https://github.com/Saikomantisu/hush-theme/issues"
   }
 }
